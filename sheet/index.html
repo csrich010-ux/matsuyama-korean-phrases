@@ -1,204 +1,231 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>かんたん韓国語｜会話シートの発音音声</title>
-<style>
-body{margin:0;background:#fff;color:#000;font-family:"Hiragino Sans","Yu Gothic","Meiryo","Noto Sans JP","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.6}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px}
-header{padding-top:24px!important} header p{margin:0;font-size:14px} h1{margin:2px 0;font-size:26px} h2{font-size:19px;margin:32px 0 6px}
-nav{margin:10px 0} nav a{display:inline-block;margin:0 16px 4px 0} a{color:#0070C0}
-select{font:inherit;padding:3px 6px}
-ul{margin:0;padding:0;list-style:none} li{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ccc;padding:9px 4px}
-.copy span,.copy small{display:block} .copy strong{font-size:17px} .ja{font-size:15px} small{font-size:12px}
-.copy .guest{display:inline;font-size:13px;margin-right:8px}
-button{flex:none;border:1px solid #888;background:#fff;color:#000;border-radius:4px;width:42px;height:38px;font-size:15px;cursor:pointer}
-button[aria-pressed=true]{background:#ddd}
-#status{margin:0;font-size:14px} footer{padding-top:28px!important;padding-bottom:32px!important;font-size:13px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>すぐ使える！かんたん韓国語 会話シートの発音</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../oto.js"></script>
 </head>
 <body>
-<header class="wrap">
+<div id="wrap">
+
+<div id="head">
 <p>松山商工会議所</p>
-<h1>すぐ使える！かんたん韓国語</h1>
-<p>A4会話シートの32フレーズです。順番は紙と同じです。</p>
-</header>
-<main class="wrap">
-<nav aria-label="場面"><a href="#c1">① お迎え・あいさつ</a><a href="#c2">② お礼・返事</a><a href="#c3">③ ご案内・接客</a><a href="#c4">④ おもてなし・お見送り</a></nav>
-<div class="settings"><label for="speed">再生速度</label>
-<select id="speed"><option value="1">通常</option><option value=".75">ゆっくり</option></select></div>
-<p id="status" role="status"></p>
-<section id="c1"><h2>① お迎え・あいさつ</h2><ul><li><div class="copy">
-  <strong>オソ オセヨ</strong>
-  <span lang="ko">어서 오세요</span>
-  <span class="ja">いらっしゃいませ</span>
-</div><button type="button" data-src="../audio/p01.mp3" aria-pressed="false" aria-label="いらっしゃいませを再生">▶</button></li><li><div class="copy">
-  <strong>アンニョンハセヨ</strong>
-  <span lang="ko">안녕하세요</span>
-  <span class="ja">こんにちは</span>
-</div><button type="button" data-src="../audio/p02.mp3" aria-pressed="false" aria-label="こんにちはを再生">▶</button></li><li><div class="copy">
-  <strong>ファニョンハムニダ</strong>
-  <span lang="ko">환영합니다</span>
-  <span class="ja">ようこそ</span>
-</div><button type="button" data-src="audio/m01.mp3" aria-pressed="false" aria-label="ようこそを再生">▶</button></li><li><div class="copy">
-  <strong>チョウム ペプケッスムニダ</strong>
-  <span lang="ko">처음 뵙겠습니다</span>
-  <span class="ja">はじめまして</span>
-</div><button type="button" data-src="../audio/p03.mp3" aria-pressed="false" aria-label="はじめましてを再生">▶</button></li><li><div class="copy">
-  <strong>チョヌン ○○イムニダ</strong>
-  <span lang="ko">저는 ○○입니다</span>
-  <span class="ja">私は○○です</span><small>音声では「田中」を例に発音します。</small>
-</div><button type="button" data-src="audio/m02.mp3" aria-pressed="false" aria-label="私は○○ですを再生">▶</button></li><li><div class="copy">
-  <strong>チャル プタクトゥリムニダ</strong>
-  <span lang="ko">잘 부탁드립니다</span>
-  <span class="ja">よろしくお願いします</span>
-</div><button type="button" data-src="audio/m03.mp3" aria-pressed="false" aria-label="よろしくお願いしますを再生">▶</button></li><li><div class="copy">
-  <strong>イェヤカショッソヨ？</strong>
-  <span lang="ko">예약하셨어요?</span>
-  <span class="ja">ご予約はありますか？</span>
-</div><button type="button" data-src="../audio/p06.mp3" aria-pressed="false" aria-label="ご予約はありますか？を再生">▶</button></li><li><div class="copy">
-  <strong>ムオスル トワドゥリルッカヨ？</strong>
-  <span lang="ko">무엇을 도와드릴까요?</span>
-  <span class="ja">何かお手伝いしましょうか？</span>
-</div><button type="button" data-src="../audio/p04.mp3" aria-pressed="false" aria-label="何かお手伝いしましょうか？を再生">▶</button></li></ul></section>
-<section id="c2"><h2>② お礼・返事</h2><ul><li><div class="copy">
-  <strong>カムサハムニダ</strong>
-  <span lang="ko">감사합니다</span>
-  <span class="ja">ありがとうございます</span>
-</div><button type="button" data-src="../audio/p34.mp3" aria-pressed="false" aria-label="ありがとうございますを再生">▶</button></li><li><div class="copy">
-  <strong>チェソンハムニダ</strong>
-  <span lang="ko">죄송합니다</span>
-  <span class="ja">申し訳ありません</span>
-</div><button type="button" data-src="../audio/p29.mp3" aria-pressed="false" aria-label="申し訳ありませんを再生">▶</button></li><li><div class="copy">
-  <strong>チャムシマン キダリョ ジュセヨ</strong>
-  <span lang="ko">잠시만 기다려 주세요</span>
-  <span class="ja">少々お待ちください</span>
-</div><button type="button" data-src="../audio/p11.mp3" aria-pressed="false" aria-label="少々お待ちくださいを再生">▶</button></li><li><div class="copy">
-  <strong>ネ ／ アニヨ</strong>
-  <span lang="ko">네 / 아니요</span>
-  <span class="ja">はい ／ いいえ</span>
-</div><button type="button" data-src="audio/m04.mp3" aria-pressed="false" aria-label="はい ／ いいえを再生">▶</button></li><li><div class="copy">
-  <strong>アルゲッスムニダ</strong>
-  <span lang="ko">알겠습니다</span>
-  <span class="ja">かしこまりました</span>
-</div><button type="button" data-src="audio/m05.mp3" aria-pressed="false" aria-label="かしこまりましたを再生">▶</button></li><li><div class="copy">
-  <strong>チョンチョニ マルッスメ ジュセヨ</strong>
-  <span lang="ko">천천히 말씀해 주세요</span>
-  <span class="ja">ゆっくりお話しください</span>
-</div><button type="button" data-src="../audio/p30.mp3" aria-pressed="false" aria-label="ゆっくりお話しくださいを再生">▶</button></li><li><div class="copy">
-  <strong>ファギネ ボゲッスムニダ</strong>
-  <span lang="ko">확인해 보겠습니다</span>
-  <span class="ja">確認いたします</span>
-</div><button type="button" data-src="../audio/p10.mp3" aria-pressed="false" aria-label="確認いたしますを再生">▶</button></li><li><div class="copy">
-  <strong>タシ ハンボン マルッスメ ジュセヨ</strong>
-  <span lang="ko">다시 한 번 말씀해 주세요</span>
-  <span class="ja">もう一度お願いします</span>
-</div><button type="button" data-src="../audio/p31.mp3" aria-pressed="false" aria-label="もう一度お願いしますを再生">▶</button></li></ul></section>
-<section id="c3"><h2>③ ご案内・接客</h2><ul><li><div class="copy">
-  <strong>イッチョグロ オセヨ</strong>
-  <span lang="ko">이쪽으로 오세요</span>
-  <span class="ja">こちらへどうぞ</span>
-</div><button type="button" data-src="../audio/p13.mp3" aria-pressed="false" aria-label="こちらへどうぞを再生">▶</button></li><li><div class="copy">
-  <strong>ミョッ プニセヨ？</strong>
-  <span lang="ko">몇 분이세요?</span>
-  <span class="ja">何名様ですか？</span>
-</div><button type="button" data-src="../audio/p08.mp3" aria-pressed="false" aria-label="何名様ですか？を再生">▶</button></li><li><div class="copy">
-  <strong>イッチョゲ アンジャ ジュセヨ</strong>
-  <span lang="ko">이쪽에 앉아 주세요</span>
-  <span class="ja">こちらにおかけください</span>
-</div><button type="button" data-src="../audio/p12.mp3" aria-pressed="false" aria-label="こちらにおかけくださいを再生">▶</button></li><li><div class="copy">
-  <strong>ファジャンシルン チョッチョギムニダ</strong>
-  <span lang="ko">화장실은 저쪽입니다</span>
-  <span class="ja">お手洗いはあちらです</span>
-</div><button type="button" data-src="../audio/p14.mp3" aria-pressed="false" aria-label="お手洗いはあちらですを再生">▶</button></li><li><div class="copy">
-  <strong>カドゥ ドェヨ</strong>
-  <span lang="ko">카드 돼요</span>
-  <span class="ja">カードが使えます</span>
-</div><button type="button" data-src="audio/m06.mp3" aria-pressed="false" aria-label="カードが使えますを再生">▶</button></li><li><div class="copy">
-  <strong>ケンチャヌセヨ？</strong>
-  <span lang="ko">괜찮으세요?</span>
-  <span class="ja">大丈夫ですか？</span>
-</div><button type="button" data-src="audio/m07.mp3" aria-pressed="false" aria-label="大丈夫ですか？を再生">▶</button></li><li><div class="copy">
-  <strong>キョルチェヌン オットケ ハシゲッソヨ？</strong>
-  <span lang="ko">결제는 어떻게 하시겠어요?</span>
-  <span class="ja">お支払い方法は？</span>
-</div><button type="button" data-src="../audio/p20.mp3" aria-pressed="false" aria-label="お支払い方法は？を再生">▶</button></li><li><div class="copy">
-  <strong>ヨンスジュン ヨギ イッスムニダ</strong>
-  <span lang="ko">영수증 여기 있습니다</span>
-  <span class="ja">レシートはこちらです</span>
-</div><button type="button" data-src="../audio/p22.mp3" aria-pressed="false" aria-label="レシートはこちらですを再生">▶</button></li></ul></section>
-<section id="c4"><h2>④ おもてなし・お見送り</h2><ul><li><div class="copy">
-  <strong>マシッケ トゥセヨ</strong>
-  <span lang="ko">맛있게 드세요</span>
-  <span class="ja">お召し上がりください</span>
-</div><button type="button" data-src="../audio/p23.mp3" aria-pressed="false" aria-label="お召し上がりくださいを再生">▶</button></li><li><div class="copy">
-  <strong>イムマセ マジュセヨ？</strong>
-  <span lang="ko">입맛에 맞으세요?</span>
-  <span class="ja">お口に合いますか？</span>
-</div><button type="button" data-src="../audio/p27.mp3" aria-pressed="false" aria-label="お口に合いますか？を再生">▶</button></li><li><div class="copy">
-  <strong>エヒメ ミョンムリエヨ</strong>
-  <span lang="ko">에히메 명물이에요</span>
-  <span class="ja">愛媛の名物です</span>
-</div><button type="button" data-src="audio/m08.mp3" aria-pressed="false" aria-label="愛媛の名物ですを再生">▶</button></li><li><div class="copy">
-  <strong>スゴハショッスムニダ</strong>
-  <span lang="ko">수고하셨습니다</span>
-  <span class="ja">お疲れさまでした</span>
-</div><button type="button" data-src="audio/m09.mp3" aria-pressed="false" aria-label="お疲れさまでしたを再生">▶</button></li><li><div class="copy">
-  <strong>アンニョンヒ カセヨ</strong>
-  <span lang="ko">안녕히 가세요</span>
-  <span class="ja">さようなら（お見送り）</span>
-</div><button type="button" data-src="../audio/p36.mp3" aria-pressed="false" aria-label="さようなら（お見送り）を再生">▶</button></li><li><div class="copy">
-  <strong>ット オセヨ</strong>
-  <span lang="ko">또 오세요</span>
-  <span class="ja">またお越しください</span>
-</div><button type="button" data-src="../audio/p37.mp3" aria-pressed="false" aria-label="またお越しくださいを再生">▶</button></li><li><div class="copy">
-  <strong>ムル ト ドゥリルッカヨ？</strong>
-  <span lang="ko">물 더 드릴까요?</span>
-  <span class="ja">お水をお足ししますか？</span>
-</div><button type="button" data-src="../audio/p28.mp3" aria-pressed="false" aria-label="お水をお足ししますか？を再生">▶</button></li><li><div class="copy">
-  <strong>チョウン ヨヘン ドェセヨ</strong>
-  <span lang="ko">좋은 여행 되세요</span>
-  <span class="ja">よいご旅行を</span>
-</div><button type="button" data-src="../audio/p38.mp3" aria-pressed="false" aria-label="よいご旅行をを再生">▶</button></li></ul></section>
-</main>
-<footer class="wrap">松山商工会議所 総合企画部　<a href="tel:0899414111">089-941-4111</a></footer>
-<script>
-const player = new Audio();
-const speed = document.querySelector('#speed');
-const status = document.querySelector('#status');
-let active = null;
-function reset() {
-  if (active) {
-    active.setAttribute('aria-pressed', 'false');
-    active.textContent = '▶';
-    active.setAttribute('aria-label', active.dataset.label);
-  }
-  active = null;
-}
-player.addEventListener('ended', reset);
-speed.addEventListener('change', () => { player.playbackRate = Number(speed.value); });
-document.querySelectorAll('button[data-src]').forEach(button => {
-  button.dataset.label = button.getAttribute('aria-label');
-  button.addEventListener('click', async () => {
-    status.textContent = '';
-    if (active === button) { player.pause(); reset(); return; }
-    reset();
-    active = button;
-    player.src = button.dataset.src;
-    player.playbackRate = Number(speed.value);
-    button.setAttribute('aria-pressed', 'true');
-    button.setAttribute('aria-label', '再生を停止');
-    button.textContent = '■';
-    try { await player.play(); }
-    catch (error) {
-      if (active === button && error.name !== 'AbortError') {
-        status.textContent = '音声を再生できませんでした。もう一度お試しください。';
-        reset();
-      }
-    }
-  });
-});
-</script>
+<h1>すぐ使える！かんたん韓国語<br><small>会話シートの発音</small></h1>
+</div>
+
+<div id="main">
+
+<p>A4の会話シートにある32の文の発音です。順番は紙と同じです。<br>「聞く」を押すと発音が流れます。速くて聞き取れない時は「ゆっくり」を押してください。</p>
+
+<div class="mokuji">
+<b>もくじ</b>
+<a href="#c1">① お迎え・あいさつ</a>
+<a href="#c2">② お礼・返事</a>
+<a href="#c3">③ ご案内・接客</a>
+<a href="#c4">④ おもてなし・お見送り</a>
+</div>
+
+<div id="c1">
+<h2>① お迎え・あいさつ</h2>
+<table>
+<tr><th>読み方・韓国語</th><th class="ja">日本語</th><th class="oto">発音</th></tr>
+<tr>
+<td class="yomi"><b>オソ オセヨ</b><br><span lang="ko">어서 오세요</span></td>
+<td>いらっしゃいませ</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p01.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p01.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>アンニョンハセヨ</b><br><span lang="ko">안녕하세요</span></td>
+<td>こんにちは</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p02.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p02.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ファニョンハムニダ</b><br><span lang="ko">환영합니다</span></td>
+<td>ようこそ</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m01.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m01.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チョウム ペプケッスムニダ</b><br><span lang="ko">처음 뵙겠습니다</span></td>
+<td>はじめまして</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p03.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p03.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チョヌン ○○イムニダ</b><br><span lang="ko">저는 ○○입니다</span></td>
+<td>私は○○です<br><small>音声は「田中」の例です</small></td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m02.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m02.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チャル プタクトゥリムニダ</b><br><span lang="ko">잘 부탁드립니다</span></td>
+<td>よろしくお願いします</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m03.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m03.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>イェヤカショッソヨ？</b><br><span lang="ko">예약하셨어요?</span></td>
+<td>ご予約はありますか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p06.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p06.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ムオスル トワドゥリルッカヨ？</b><br><span lang="ko">무엇을 도와드릴까요?</span></td>
+<td>何かお手伝いしましょうか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p04.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p04.mp3',0.7)"></td>
+</tr>
+</table>
+<p class="top"><a href="#head">▲ページの先頭へ</a></p>
+</div>
+
+<div id="c2">
+<h2>② お礼・返事</h2>
+<table>
+<tr><th>読み方・韓国語</th><th class="ja">日本語</th><th class="oto">発音</th></tr>
+<tr>
+<td class="yomi"><b>カムサハムニダ</b><br><span lang="ko">감사합니다</span></td>
+<td>ありがとうございます</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p34.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p34.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チェソンハムニダ</b><br><span lang="ko">죄송합니다</span></td>
+<td>申し訳ありません</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p29.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p29.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チャムシマン キダリョ ジュセヨ</b><br><span lang="ko">잠시만 기다려 주세요</span></td>
+<td>少々お待ちください</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p11.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p11.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ネ ／ アニヨ</b><br><span lang="ko">네 / 아니요</span></td>
+<td>はい ／ いいえ</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m04.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m04.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>アルゲッスムニダ</b><br><span lang="ko">알겠습니다</span></td>
+<td>かしこまりました</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m05.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m05.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チョンチョニ マルッスメ ジュセヨ</b><br><span lang="ko">천천히 말씀해 주세요</span></td>
+<td>ゆっくりお話しください</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p30.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p30.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ファギネ ボゲッスムニダ</b><br><span lang="ko">확인해 보겠습니다</span></td>
+<td>確認いたします</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p10.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p10.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>タシ ハンボン マルッスメ ジュセヨ</b><br><span lang="ko">다시 한 번 말씀해 주세요</span></td>
+<td>もう一度お願いします</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p31.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p31.mp3',0.7)"></td>
+</tr>
+</table>
+<p class="top"><a href="#head">▲ページの先頭へ</a></p>
+</div>
+
+<div id="c3">
+<h2>③ ご案内・接客</h2>
+<table>
+<tr><th>読み方・韓国語</th><th class="ja">日本語</th><th class="oto">発音</th></tr>
+<tr>
+<td class="yomi"><b>イッチョグロ オセヨ</b><br><span lang="ko">이쪽으로 오세요</span></td>
+<td>こちらへどうぞ</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p13.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p13.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ミョッ プニセヨ？</b><br><span lang="ko">몇 분이세요?</span></td>
+<td>何名様ですか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p08.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p08.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>イッチョゲ アンジャ ジュセヨ</b><br><span lang="ko">이쪽에 앉아 주세요</span></td>
+<td>こちらにおかけください</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p12.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p12.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ファジャンシルン チョッチョギムニダ</b><br><span lang="ko">화장실은 저쪽입니다</span></td>
+<td>お手洗いはあちらです</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p14.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p14.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>カドゥ ドェヨ</b><br><span lang="ko">카드 돼요</span></td>
+<td>カードが使えます</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m06.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m06.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ケンチャヌセヨ？</b><br><span lang="ko">괜찮으세요?</span></td>
+<td>大丈夫ですか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m07.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m07.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>キョルチェヌン オットケ ハシゲッソヨ？</b><br><span lang="ko">결제는 어떻게 하시겠어요?</span></td>
+<td>お支払い方法は？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p20.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p20.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ヨンスジュン ヨギ イッスムニダ</b><br><span lang="ko">영수증 여기 있습니다</span></td>
+<td>レシートはこちらです</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p22.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p22.mp3',0.7)"></td>
+</tr>
+</table>
+<p class="top"><a href="#head">▲ページの先頭へ</a></p>
+</div>
+
+<div id="c4">
+<h2>④ おもてなし・お見送り</h2>
+<table>
+<tr><th>読み方・韓国語</th><th class="ja">日本語</th><th class="oto">発音</th></tr>
+<tr>
+<td class="yomi"><b>マシッケ トゥセヨ</b><br><span lang="ko">맛있게 드세요</span></td>
+<td>お召し上がりください</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p23.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p23.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>イムマセ マジュセヨ？</b><br><span lang="ko">입맛에 맞으세요?</span></td>
+<td>お口に合いますか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p27.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p27.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>エヒメ ミョンムリエヨ</b><br><span lang="ko">에히메 명물이에요</span></td>
+<td>愛媛の名物です</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m08.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m08.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>スゴハショッスムニダ</b><br><span lang="ko">수고하셨습니다</span></td>
+<td>お疲れさまでした</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'audio/m09.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'audio/m09.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>アンニョンヒ カセヨ</b><br><span lang="ko">안녕히 가세요</span></td>
+<td>さようなら（お見送り）</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p36.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p36.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ット オセヨ</b><br><span lang="ko">또 오세요</span></td>
+<td>またお越しください</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p37.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p37.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>ムル ト ドゥリルッカヨ？</b><br><span lang="ko">물 더 드릴까요?</span></td>
+<td>お水をお足ししますか？</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p28.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p28.mp3',0.7)"></td>
+</tr>
+<tr>
+<td class="yomi"><b>チョウン ヨヘン ドェセヨ</b><br><span lang="ko">좋은 여행 되세요</span></td>
+<td>よいご旅行を</td>
+<td class="oto"><input type="button" value="聞く" onclick="kiku(this,'../audio/p38.mp3')"> <input type="button" value="ゆっくり" onclick="kiku(this,'../audio/p38.mp3',0.7)"></td>
+</tr>
+</table>
+<p class="top"><a href="#head">▲ページの先頭へ</a></p>
+</div>
+
+
+</div>
+
+<div id="foot">
+松山商工会議所 総合企画部　TEL <a href="tel:0899414111">089-941-4111</a>
+</div>
+
+</div>
 </body>
 </html>

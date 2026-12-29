@@ -26,18 +26,24 @@ for c in json.loads((folder / "phrases.json").read_text(encoding="utf-8"))["cate
     for p in c["phrases"]:
         items.append((p["id"], base + "#" + p["id"], p["kana"] + "（" + p["ja"] + "）"))
 
-html = ['<!doctype html><html lang="ja"><meta charset="utf-8">',
-        '<meta name="viewport" content="width=device-width,initial-scale=1"><title>QRコード一覧</title>',
-        "<style>body{font-family:sans-serif;margin:16px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}",
-        "figure{margin:0;border:1px solid #ccc;padding:8px;text-align:center;font-size:12px}img{width:100%}small{word-break:break-all}</style>",
-        "<h1>QRコード一覧</h1><main>"]
+html = ["<!DOCTYPE html>", '<html lang="ja">', "<head>", '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">', "<title>QRコード一覧</title>",
+        "<style>", "body { font-family: Meiryo, sans-serif; font-size: 13px; }",
+        "td { border: 1px solid #999; width: 170px; padding: 6px; text-align: center; vertical-align: top; }",
+        "</style>", "</head>", "<body>", "<h1>QRコード一覧</h1>", "<table>"]
+n = 0
 for name, url, label in items:
     qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=10, border=2)
     qr.add_data(url)
     qr.make(fit=True)
     qr.make_image(image_factory=qrcode.image.svg.SvgPathImage).save(out / (name + ".svg"))
     qr.make_image(fill_color="black", back_color="white").save(out / (name + ".png"))
-    html.append(f'<figure><img src="{name}.svg" alt=""><figcaption><b>{name}</b><br>{label}<br><small>{url}</small></figcaption></figure>')
-html.append("</main></html>")
-(out / "index.html").write_text("\n".join(html), encoding="utf-8")
+    if n % 4 == 0:
+        html.append("<tr>")
+    html.append(f'<td><img src="{name}.svg" width="150" alt=""><br><b>{name}</b><br>{label}</td>')
+    n += 1
+    if n % 4 == 0 or n == len(items):
+        html.append("</tr>")
+html += ["</table>", "</body>", "</html>"]
+(out / "index.html").write_text("\n".join(html) + "\n", encoding="utf-8")
 print(len(items), "個作りました")
