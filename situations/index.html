@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>かんたん韓国語 シチュエーション別フレーズ60</title>
+<meta name="description" content="松山商工会議所「すぐ使える！かんたん韓国語」シートの音声ページ">
+<style>
+body{margin:0;background:#fff;color:#000;font-family:"Hiragino Sans","Yu Gothic","Meiryo","Noto Sans JP","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.6}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding-top:24px} header p{margin:0;font-size:14px} h1{margin:2px 0;font-size:26px}
+nav{margin-top:10px} nav a{display:inline-block;margin:0 16px 4px 0} a{color:#0070C0}
+section{scroll-margin-top:8px} h2{font-size:19px;margin:32px 0 6px;overflow:hidden}
+table{width:100%;border-collapse:collapse} td{border-bottom:1px solid #ccc;padding:9px 4px;vertical-align:middle}
+tr{scroll-margin:40vh} tr.on td{background:#eee}
+td:first-child{width:34%;font-size:15px} td:last-child{width:74px;text-align:right}
+.ko{font-size:18px;font-weight:bold;display:block;word-break:keep-all} .ka{font-size:13px;display:block;word-break:keep-all}
+td small{display:block;font-size:12px}
+button{border:1px solid #888;background:#fff;color:#000;border-radius:4px;font:inherit;font-size:15px;cursor:pointer}
+td button{width:70px;height:38px;display:block;margin:3px 0 3px auto} td .slow{height:30px;font-size:12px}
+h2 button{float:right;font-size:13px;font-weight:normal;padding:3px 10px} button:disabled{color:#aaa;border-color:#ccc}
+#listen{display:none;position:fixed;left:0;right:0;bottom:0;width:100%;padding:14px;border:0;border-top:1px solid #000;border-radius:0;font-size:17px;font-weight:bold}
+ul{margin:8px 0 0;padding-left:20px;font-size:15px} footer{padding:28px 16px 80px;font-size:13px}
+</style>
+</head>
+<body>
+<header><p>松山商工会議所</p><h1>すぐ使える！かんたん韓国語</h1><p>シチュエーション別フレーズ60</p><nav id="nav"></nav></header>
+<main>
+<p>▶ を押すと発音が聞けます。「ゆっくり」は同じ音声を遅くして流します。</p>
+<div id="list"></div>
+<h2>発音のコツ</h2>
+<ul>
+<li>「ムニダ」の「ム」は、口を閉じるだけで軽く言います。</li>
+<li>小さい「ッ」と、語尾の「プ」「ク」は、息を止めて短く言います。</li>
+<li>「〜ヨ」で終わる言い方は、丁寧でやわらかく聞こえます。</li>
+<li>通じない時は、ハングルを指さして見せてください。</li>
+</ul>
+</main>
+<footer>お問い合わせ　松山商工会議所 総合企画部　<a href="tel:0899414111">089-941-4111</a></footer>
+<button id="listen" type="button"></button>
+<script>
+var a = new Audio(), rest = [], allBtn = null, bar = document.getElementById('listen');
+
+function row(id) { return document.getElementById(id); }
+function mark(id) {
+  document.querySelectorAll('tr.on').forEach(function (r) { r.classList.remove('on'); });
+  if (id) row(id).classList.add('on');
+}
+function play(id, speed) {
+  a.src = 'audio/' + id + '.mp3';
+  a.playbackRate = speed || 1;
+  mark(id);
+  a.play().catch(function () {});
+}
+function stopAll() {
+  rest = [];
+  if (allBtn) allBtn.textContent = '全部聞く';
+  allBtn = null;
+}
+function playAll(c, b) {
+  if (allBtn === b) { stopAll(); a.pause(); mark(); return; }
+  stopAll();
+  allBtn = b;
+  b.textContent = '止める';
+  rest = Array.from(document.querySelectorAll('#' + c + ' tr')).map(function (r) { return r.id; });
+  play(rest.shift());
+}
+function next() {
+  if (rest.length) setTimeout(function () { if (rest.length) play(rest.shift()); }, 700);
+  else { mark(); stopAll(); }
+}
+a.addEventListener('ended', next);
+a.addEventListener('error', next);
+
+function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+function show(d) {
+  var num = ["① ", "② ", "③ ", "④ ", "⑤ ", "⑥ "];
+  document.getElementById('nav').innerHTML = d.categories.map(function (c, i) {
+    return '<a href="#' + c.id + '">' + (num[i] || '') + c.title + '</a>';
+  }).join('');
+  document.getElementById('list').innerHTML = d.categories.map(function (c, i) {
+    return '<section id="' + c.id + '"><h2><button data-all="' + c.id + '">全部聞く</button>' + (num[i] || '') + c.title + '</h2><table>' +
+      c.phrases.map(function (p) {
+        return '<tr id="' + p.id + '"><td>' + esc(p.ja) + (p.note ? '<small>' + esc(p.note) + '</small>' : '') + '</td>' +
+          '<td lang="ko"><span class="ko">' + esc(p.ko) + '</span><span class="ka">' + esc(p.kana) + '</span></td>' +
+          '<td><button data-a="' + p.id + '" aria-label="' + esc(p.ja) + 'を聞く">▶</button>' +
+          '<button class="slow" data-a="' + p.id + '" data-s="0.7" aria-label="' + esc(p.ja) + 'をゆっくり聞く">ゆっくり</button></td></tr>';
+      }).join('') + '</table></section>';
+  }).join('');
+  fromQr();
+}
+
+// QRコードから開いた時は、その文まで移動して再生ボタンを出す
+function fromQr() {
+  var el = row(location.hash.slice(1));
+  bar.style.display = 'none';
+  mark();
+  if (!el || !el.closest('#list')) return;
+  el.scrollIntoView();
+  if (el.tagName === 'TR') mark(el.id);
+  bar.textContent = el.tagName === 'TR' ? '▶ 音声を聞く' : '▶ 全部聞く';
+  bar.style.display = 'block';
+  bar.onclick = function () {
+    bar.style.display = 'none';
+    if (el.tagName === 'TR') { stopAll(); play(el.id); }
+    else playAll(el.id, el.querySelector('h2 button'));
+  };
+}
+window.addEventListener('hashchange', fromQr);
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.a) { stopAll(); play(b.dataset.a, Number(b.dataset.s)); }
+  if (b.dataset.all) playAll(b.dataset.all, b);
+});
+fetch('phrases.json').then(function (r) { return r.json(); }).then(show).catch(function () {
+  document.getElementById('list').textContent = '読み込めませんでした。ページを開き直してください。';
+});
+</script>
+</body>
+</html>
