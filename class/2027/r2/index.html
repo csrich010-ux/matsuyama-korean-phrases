@@ -8,34 +8,35 @@
 <script src="../../../oto.js"></script>
 </head>
 <body>
-<div id="wrap">
 
-<div id="head">
-<p>松山商工会議所　みんなの接客2027</p>
-<h1>接客の韓国語　第2回 復習ページ</h1>
+<div id="nav">
+<div class="in">
+<a href="#head" id="name">接客の韓国語</a>
+<p>
+<a href="../r1/">第1回</a>
+<b>第2回</b>
+<a href="../r3/">第3回</a>
+<a href="../r4/">第4回</a>
+</p>
+</div>
 </div>
 
-<ul id="menu">
-<li><a href="../r1/">第1回</a></li>
-<li class="ima">第2回</li>
-<li><a href="../r3/">第3回</a></li>
-<li><a href="../r4/">第4回</a></li>
-</ul>
+<div id="head">
+<p class="org">松山商工会議所　みんなの接客2027</p>
+<h1>第2回 復習ページ</h1>
+<p class="sub">2月10日（水）　お迎えとご案内</p>
+</div>
 
-<div id="main">
+<p class="lead">「聞く」を押すと、一つずつ発音が聞けます。<br>続けて聞く時は、下のプレーヤーを使ってください。<br>1回目はふつうの速さ、2回目はゆっくりです。</p>
 
-<p><b>2月10日（水）　お迎えとご案内</b></p>
-<p>「聞く」を押すと、一つずつ発音が聞けます。<br>表の下のプレーヤーは、続けて聞く時に使ってください。1回目はふつうの速さ、2回目はゆっくりです。</p>
-
-<div class="mokuji">
-<b>もくじ</b>
+<div id="mokuji">
 <a href="#k1">人数の言い方</a>
 <a href="#k2">お迎えとご予約の確認</a>
 <a href="#k3">お客様の答え</a>
 <a href="#k4">お席へのご案内</a>
 <a href="#k5">売り場でのひとこと</a>
 <a href="#k6">お名前の聞き取り</a>
-<b>会話</b>
+<p>会話</p>
 <a href="#w1">人数とご予約の確認</a>
 <a href="#w2">お名前の確認</a>
 <a href="#w3">お席とお手洗いのご案内</a>
@@ -44,149 +45,184 @@
 <a href="#w6">実践練習② 会社・サロンの受付</a>
 </div>
 
-<h2 id="k1">人数の言い方</h2>
+<div class="sec" id="k1">
+<div class="in">
+<h2>人数の言い方</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>1人です</td><td class="yomi"><b lang="ko">한 명이에요.</b><br>ハン ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m1.mp3')"></td></tr>
-<tr><td>2人です</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c1.mp3')"></td></tr>
-<tr><td>3人です</td><td class="yomi"><b lang="ko">세 명이에요.</b><br>セ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m3.mp3')"></td></tr>
-<tr><td>4人です</td><td class="yomi"><b lang="ko">네 명이에요.</b><br>ネ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m4.mp3')"></td></tr>
+<tr><td class="ja">1人です</td><td class="yomi"><b lang="ko">한 명이에요.</b><br>ハン ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m1.mp3')"></td></tr>
+<tr><td class="ja">2人です</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c1.mp3')"></td></tr>
+<tr><td class="ja">3人です</td><td class="yomi"><b lang="ko">세 명이에요.</b><br>セ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m3.mp3')"></td></tr>
+<tr><td class="ja">4人です</td><td class="yomi"><b lang="ko">네 명이에요.</b><br>ネ ミョンイエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/m4.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba1.mp3"></audio>
+</div>
+</div>
 
-<h2 id="k2">お迎えとご予約の確認</h2>
+<div class="sec" id="k2">
+<div class="in">
+<h2>お迎えとご予約の確認</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>何名様ですか</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s1.mp3')"></td></tr>
-<tr><td>ご予約はされていますか</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s2.mp3')"></td></tr>
-<tr><td>お名前をうかがえますか</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s3.mp3')"></td></tr>
-<tr><td>少々お待ちください</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s6.mp3')"></td></tr>
+<tr><td class="ja">何名様ですか</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s1.mp3')"></td></tr>
+<tr><td class="ja">ご予約はされていますか</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s2.mp3')"></td></tr>
+<tr><td class="ja">お名前をうかがえますか</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s3.mp3')"></td></tr>
+<tr><td class="ja">少々お待ちください</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s6.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba2.mp3"></audio>
+</div>
+</div>
 
-<h2 id="k3">お客様の答え</h2>
+<div class="sec" id="k3">
+<div class="in">
+<h2>お客様の答え</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>はい、予約しました</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c2.mp3')"></td></tr>
-<tr><td>いいえ</td><td class="yomi"><b lang="ko">아니요.</b><br>アニヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c3.mp3')"></td></tr>
-<tr><td>キム・ミンスです</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c4.mp3')"></td></tr>
+<tr><td class="ja">はい、予約しました</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c2.mp3')"></td></tr>
+<tr><td class="ja">いいえ</td><td class="yomi"><b lang="ko">아니요.</b><br>アニヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c3.mp3')"></td></tr>
+<tr><td class="ja">キム・ミンスです</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c4.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba3.mp3"></audio>
+</div>
+</div>
 
-<h2 id="k4">お席へのご案内</h2>
+<div class="sec" id="k4">
+<div class="in">
+<h2>お席へのご案内</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>こちらへどうぞ</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s4.mp3')"></td></tr>
-<tr><td>こちらにおかけください</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s5.mp3')"></td></tr>
-<tr><td>あちらです</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s7.mp3')"></td></tr>
-<tr><td>トイレはどこですか</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c5.mp3')"></td></tr>
+<tr><td class="ja">こちらへどうぞ</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s4.mp3')"></td></tr>
+<tr><td class="ja">こちらにおかけください</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s5.mp3')"></td></tr>
+<tr><td class="ja">あちらです</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/s7.mp3')"></td></tr>
+<tr><td class="ja">トイレはどこですか</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/c5.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba4.mp3"></audio>
+</div>
+</div>
 
-<h2 id="k5">売り場でのひとこと</h2>
+<div class="sec" id="k5">
+<div class="in">
+<h2>売り場でのひとこと</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>何をお探しですか</td><td class="yomi"><b lang="ko">무엇을 찾으세요?</b><br>ムオスル チャジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w1.mp3')"></td></tr>
-<tr><td>見ているだけです</td><td class="yomi"><b lang="ko">그냥 볼게요.</b><br>クニャン ボルケヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w2.mp3')"></td></tr>
-<tr><td>お気軽にご覧ください</td><td class="yomi"><b lang="ko">편하게 둘러보세요.</b><br>ピョナゲ トゥルロボセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w3.mp3')"></td></tr>
-<tr><td>こちらはいかがですか</td><td class="yomi"><b lang="ko">이건 어떠세요?</b><br>イゴン オットセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/h2.mp3')"></td></tr>
+<tr><td class="ja">何をお探しですか</td><td class="yomi"><b lang="ko">무엇을 찾으세요?</b><br>ムオスル チャジュセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w1.mp3')"></td></tr>
+<tr><td class="ja">見ているだけです</td><td class="yomi"><b lang="ko">그냥 볼게요.</b><br>クニャン ボルケヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w2.mp3')"></td></tr>
+<tr><td class="ja">お気軽にご覧ください</td><td class="yomi"><b lang="ko">편하게 둘러보세요.</b><br>ピョナゲ トゥルロボセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/w3.mp3')"></td></tr>
+<tr><td class="ja">こちらはいかがですか</td><td class="yomi"><b lang="ko">이건 어떠세요?</b><br>イゴン オットセヨ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/h2.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba5.mp3"></audio>
+</div>
+</div>
 
-<h2 id="k6">お名前の聞き取り</h2>
+<div class="sec" id="k6">
+<div class="in">
+<h2>お名前の聞き取り</h2>
 <table>
-<tr><th class="ja">日本語</th><th>韓国語・読み方</th><th class="oto1">発音</th></tr>
-<tr><td>イ・ジウンです</td><td class="yomi"><b lang="ko">이지은입니다.</b><br>イ ジウニムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na1.mp3')"></td></tr>
-<tr><td>パク・ソジュンです</td><td class="yomi"><b lang="ko">박서준입니다.</b><br>パク ソジュニムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na2.mp3')"></td></tr>
-<tr><td>チェ・ユナです</td><td class="yomi"><b lang="ko">최유나입니다.</b><br>チェ ユナイムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na3.mp3')"></td></tr>
+<tr><td class="ja">イ・ジウンです</td><td class="yomi"><b lang="ko">이지은입니다.</b><br>イ ジウニムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na1.mp3')"></td></tr>
+<tr><td class="ja">パク・ソジュンです</td><td class="yomi"><b lang="ko">박서준입니다.</b><br>パク ソジュニムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na2.mp3')"></td></tr>
+<tr><td class="ja">チェ・ユナです</td><td class="yomi"><b lang="ko">최유나입니다.</b><br>チェ ユナイムニダ</td><td class="oto1"><input type="button" value="聞く" onclick="kiku(this,'audio/na3.mp3')"></td></tr>
 </table>
 <audio controls preload="none" src="audio/kotoba6.mp3"></audio>
+</div>
+</div>
 
-<p class="top"><a href="#head">ページの先頭へ</a></p>
-
-<h2>会話</h2>
-<p>A：スタッフ　<span class="okyaku">B：お客様</span></p>
-
-<h3 id="w1">人数とご予約の確認</h3>
+<div class="sec" id="w1">
+<div class="in">
+<h2><small>会話</small><br>人数とご予約の確認</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">어서 오세요.</b><br>オソ オセヨ</td><td>いらっしゃいませ</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td>何名様ですか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td>2人です</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td>ご予約はされていますか</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">어서 오세요.</b><br>オソ オセヨ</td><td class="ja2">いらっしゃいませ</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td class="ja2">何名様ですか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td class="ja2">2人です</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td class="ja2">ご予約はされていますか</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa1.mp3"></audio>
+</div>
+</div>
 
-<h3 id="w2">お名前の確認</h3>
+<div class="sec" id="w2">
+<div class="in">
+<h2><small>会話</small><br>お名前の確認</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td>はい、予約しました</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td>お名前をうかがえますか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td>キム・ミンスです</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td>少々お待ちください</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td class="ja2">はい、予約しました</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td class="ja2">お名前をうかがえますか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td class="ja2">キム・ミンスです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td class="ja2">少々お待ちください</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa2.mp3"></audio>
+</div>
+</div>
 
-<h3 id="w3">お席とお手洗いのご案内</h3>
+<div class="sec" id="w3">
+<div class="in">
+<h2><small>会話</small><br>お席とお手洗いのご案内</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td>こちらへどうぞ</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td>こちらにおかけください</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td>トイレはどこですか</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td>あちらです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td class="ja2">こちらへどうぞ</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td class="ja2">こちらにおかけください</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td class="ja2">トイレはどこですか</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td class="ja2">あちらです</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa3.mp3"></audio>
+</div>
+</div>
 
-<h3 id="w4">売り場での声かけ</h3>
+<div class="sec" id="w4">
+<div class="in">
+<h2><small>会話</small><br>売り場での声かけ</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">무엇을 찾으세요?</b><br>ムオスル チャジュセヨ</td><td>何をお探しですか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">그냥 볼게요.</b><br>クニャン ボルケヨ</td><td>見ているだけです</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">편하게 둘러보세요.</b><br>ピョナゲ トゥルロボセヨ</td><td>お気軽にご覧ください</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 감사합니다.</b><br>ネ、カムサハムニダ</td><td>はい、ありがとうございます</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">무엇을 찾으세요?</b><br>ムオスル チャジュセヨ</td><td class="ja2">何をお探しですか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">그냥 볼게요.</b><br>クニャン ボルケヨ</td><td class="ja2">見ているだけです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">편하게 둘러보세요.</b><br>ピョナゲ トゥルロボセヨ</td><td class="ja2">お気軽にご覧ください</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 감사합니다.</b><br>ネ、カムサハムニダ</td><td class="ja2">はい、ありがとうございます</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa4.mp3"></audio>
+</div>
+</div>
 
-<h3 id="w5">実践練習① ご予約のお客様のご案内</h3>
+<div class="sec" id="w5">
+<div class="in">
+<h2>実践練習① ご予約のお客様のご案内</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">어서 오세요.</b><br>オソ オセヨ</td><td>いらっしゃいませ</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td>何名様ですか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td>2人です</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td>ご予約はされていますか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td>はい、予約しました</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td>お名前をうかがえますか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td>キム・ミンスです</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td>少々お待ちください</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td>こちらへどうぞ</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td>こちらにおかけください</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td>トイレはどこですか</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td>あちらです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">어서 오세요.</b><br>オソ オセヨ</td><td class="ja2">いらっしゃいませ</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">몇 분이세요?</b><br>ミョッ プニセヨ</td><td class="ja2">何名様ですか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">두 명이에요.</b><br>トゥ ミョンイエヨ</td><td class="ja2">2人です</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td class="ja2">ご予約はされていますか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td class="ja2">はい、予約しました</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td class="ja2">お名前をうかがえますか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td class="ja2">キム・ミンスです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td class="ja2">少々お待ちください</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td class="ja2">こちらへどうぞ</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td class="ja2">こちらにおかけください</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">화장실 어디예요?</b><br>ファジャンシル オディエヨ</td><td class="ja2">トイレはどこですか</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">저쪽입니다.</b><br>チョッチョギムニダ</td><td class="ja2">あちらです</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa5.mp3"></audio>
+</div>
+</div>
 
-<h3 id="w6">実践練習② 会社・サロンの受付</h3>
+<div class="sec" id="w6">
+<div class="in">
+<h2>実践練習② 会社・サロンの受付</h2>
+<p class="ab_">A スタッフ　<span class="okyaku">B お客様</span></p>
 <table>
-<tr><th colspan="2">韓国語・読み方</th><th class="ja2">日本語</th></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">안녕하세요.</b><br>アンニョンハセヨ</td><td>こんにちは</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td>ご予約はされていますか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td>はい、予約しました</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td>お名前をうかがえますか</td></tr>
-<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td>キム・ミンスです</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td>少々お待ちください</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td>こちらへどうぞ</td></tr>
-<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td>こちらにおかけください</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">안녕하세요.</b><br>アンニョンハセヨ</td><td class="ja2">こんにちは</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">예약하셨어요?</b><br>イェヤカショッソヨ</td><td class="ja2">ご予約はされていますか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">네, 예약했어요.</b><br>ネ、イェヤケッソヨ</td><td class="ja2">はい、予約しました</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">성함이 어떻게 되세요?</b><br>ソンハミ オットケ ドェセヨ</td><td class="ja2">お名前をうかがえますか</td></tr>
+<tr><td class="ab okyaku">B</td><td class="yomi"><b lang="ko">김민수입니다.</b><br>キム ミンスイムニダ</td><td class="ja2">キム・ミンスです</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">잠시만 기다려 주세요.</b><br>チャムシマン キダリョ ジュセヨ</td><td class="ja2">少々お待ちください</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽으로 오세요.</b><br>イッチョグロ オセヨ</td><td class="ja2">こちらへどうぞ</td></tr>
+<tr><td class="ab">A</td><td class="yomi"><b lang="ko">이쪽에 앉으세요.</b><br>イッチョゲ アンジュセヨ</td><td class="ja2">こちらにおかけください</td></tr>
 </table>
 <audio controls preload="none" src="audio/kaiwa6.mp3"></audio>
-
-<p class="top"><a href="#head">ページの先頭へ</a></p>
-
 </div>
+</div>
+
 
 <div id="foot">
-松山商工会議所 総合企画部　TEL <a href="tel:0899414111">089-941-4111</a>
+<div class="in">
+松山商工会議所 総合企画部　<a href="tel:0899414111">089-941-4111</a>
+</div>
 </div>
 
-</div>
 </body>
 </html>

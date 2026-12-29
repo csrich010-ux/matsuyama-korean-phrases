@@ -2,152 +2,126 @@
 
 body {
 	margin: 0;
-	padding: 20px 0;
-	background: #ececec;
-	color: #333;
-	font-family: "Lucida Grande", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-	font-size: 14px;
-	line-height: 1.6;
+	background: #fff;
+	color: #1d1d1f;
+	font-family: "SF Pro JP", "SF Pro Text", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN W3", "Apple SD Gothic Neo", "メイリオ", Meiryo, "Malgun Gothic", sans-serif;
+	font-size: 17px;
+	line-height: 1.5;
 	-webkit-text-size-adjust: 100%;
+	-webkit-font-smoothing: antialiased;
 }
-a { color: #0070b8; text-decoration: none; }
+a { color: #06c; text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-#wrap {
-	width: 740px;
-	margin: 0 auto;
-	padding: 0 30px;
-	background: #fff;
-	border: 1px solid #d0d0d0;
-	border-radius: 5px;
-	box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+.in { max-width: 840px; margin: 0 auto; padding: 0 22px; }
+
+/* 上のメニュー */
+#nav {
+	position: -webkit-sticky;
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background: rgba(255,255,255,0.8);
+	-webkit-backdrop-filter: saturate(180%) blur(20px);
+	backdrop-filter: saturate(180%) blur(20px);
+	border-bottom: 1px solid #d2d2d7;
 }
+#nav .in { height: 52px; line-height: 52px; overflow: hidden; }
+#name { float: left; font-size: 19px; font-weight: 600; color: #1d1d1f; }
+#nav p { float: right; margin: 0; font-size: 13px; }
+#nav p a, #nav p b { margin-left: 22px; }
+#nav p a { color: #1d1d1f; }
+#nav p a:hover { color: #06c; text-decoration: none; }
+#nav p b { font-weight: normal; color: #86868b; }
 
 /* タイトル */
-#head { padding: 26px 0 16px; }
-#head p { margin: 0; font-size: 12px; color: #707070; }
-#head h1 { margin: 0; font-size: 26px; font-weight: normal; line-height: 1.4; }
-#head h1 small { font-size: 16px; color: #707070; }
+#head { padding: 64px 22px 0; text-align: center; }
+#head p { margin: 0; }
+.org { font-size: 14px; color: #6e6e73; }
+h1 { margin: 8px 0 12px; font-size: 52px; line-height: 1.2; font-weight: 700; }
+.sub { font-size: 24px; }
+.lead { margin: 28px auto; padding: 0 22px; max-width: 700px; text-align: center; color: #6e6e73; }
 
-/* 第1回〜第4回 */
-#menu {
-	margin: 0 0 20px;
-	padding: 0;
-	overflow: hidden;
-	list-style: none;
-	border: 1px solid #b8b8b8;
-	border-radius: 5px;
-	background: #e4e4e4;
-	background: linear-gradient(#fbfbfb, #d9d9d9);
-}
-#menu li {
-	float: left;
-	width: 25%;
-	box-sizing: border-box;
-	border-left: 1px solid #c4c4c4;
-	text-align: center;
-	line-height: 36px;
-}
-#menu li:first-child { border-left: 0; }
-#menu a { display: block; color: #333; text-shadow: 0 1px 0 #fff; }
-#menu .ima {
-	background: #8b8b8b;
-	background: linear-gradient(#7b7b7b, #979797);
-	color: #fff;
-	text-shadow: 0 -1px 0 #666;
-}
+#mokuji { margin: 0 auto 30px; padding: 0 22px; max-width: 760px; text-align: center; line-height: 2; scroll-margin-top: 80px; }
+#mokuji a { display: inline-block; margin: 0 14px; }
+#mokuji p { margin: 12px 0 0; font-size: 14px; color: #6e6e73; }
 
-#main { padding-bottom: 30px; }
+/* 場面ごと */
+.sec { padding: 60px 0; scroll-margin-top: 52px; }
+.sec:nth-of-type(odd) { background: #f5f5f7; }
+.sec .in { position: relative; }
+h2 { margin: 0 0 20px; font-size: 32px; line-height: 1.25; font-weight: 600; }
+h2 small { font-size: 17px; color: #6e6e73; }
+ul { margin: 0; padding-left: 1.2em; }
+li { margin-bottom: 8px; }
 
-/* もくじ */
-.mokuji {
-	border-top: 1px solid #ddd;
-	border-bottom: 1px solid #ddd;
-	padding: 10px 0;
-	margin: 18px 0;
-}
-.mokuji b { display: block; font-size: 12px; font-weight: normal; color: #707070; }
-.mokuji a { margin-right: 18px; display: inline-block; line-height: 1.9; }
-
-h2 { font-size: 20px; font-weight: normal; margin: 40px 0 10px; }
-h3 { font-size: 15px; margin: 28px 0 8px; }
-
-/* 表 */
-table {
-	width: 100%;
-	border-collapse: collapse;
-	border: 1px solid #c8c8c8;
-}
-th, td { padding: 7px 10px; text-align: left; }
-th {
-	border-bottom: 1px solid #c8c8c8;
-	background: #eee;
-	background: linear-gradient(#fdfdfd, #e3e3e3);
-	font-size: 12px;
-	font-weight: normal;
-	color: #555;
-}
-tr:nth-child(odd) td { background: #f1f5fa; }
-td b { font-size: 17px; word-break: keep-all; }
-td small { font-size: 12px; color: #666; }
-td.yomi { word-break: keep-all; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 14px 10px 14px 0; border-top: 1px solid #d2d2d7; }
+td b { font-size: 21px; font-weight: 600; word-break: keep-all; }
+td small { font-size: 12px; color: #6e6e73; }
 .ja { width: 36%; }
-.ja2 { width: 43%; }
-.oto { width: 136px; text-align: center; white-space: nowrap; }
-.oto1 { width: 60px; text-align: center; }
-.ab { width: 16px; color: #707070; }
-.okyaku { color: #c05000; }
-tr.ima td { background: #cfe0f5; }
+.ja2 { width: 44%; }
+.yomi { font-size: 15px; color: #6e6e73; word-break: keep-all; }
+.yomi b { color: #1d1d1f; }
+.oto, .oto1 { padding-right: 0; text-align: right; white-space: nowrap; }
+.ab { width: 24px; color: #6e6e73; }
+.ab_ { margin: 0 0 14px; font-size: 14px; color: #6e6e73; }
+.okyaku { color: #bf4800; }
 
+/* ボタン */
 input {
 	-webkit-appearance: none;
-	margin: 2px 0;
-	padding: 5px 11px;
-	border: 1px solid #b0b0b0;
-	border-radius: 4px;
-	background: #eee;
-	background: linear-gradient(#fff, #dedede);
-	color: #333;
+	margin: 0;
+	padding: 6px 15px;
+	border: 0;
+	border-radius: 980px;
+	background: #0071e3;
+	color: #fff;
 	font-family: inherit;
-	font-size: 13px;
+	font-size: 14px;
+	line-height: 1.4;
 	cursor: pointer;
 }
-input:active { background: #ccc; }
+input:hover { background: #0077ed; }
+.oto input + input, .tsuzuke { background: none; color: #06c; }
+.oto input + input { padding-right: 0; }
+.tsuzuke { position: absolute; right: 22px; top: 6px; padding: 6px 0; font-size: 17px; }
+.oto input + input:hover, .tsuzuke:hover { background: none; text-decoration: underline; }
 
-/* QRコードで開いた文 */
-tr.qr td { background: #cfe0f5; padding-top: 14px; padding-bottom: 14px; }
-tr.qr input { font-size: 16px; padding: 9px 12px; }
-tr.qr input:first-child {
-	border-color: #1d5a99;
-	background: #2f78c0;
-	background: linear-gradient(#5a9fe0, #2468ad);
-	color: #fff;
-}
+/* 聞いている文、QRコードで開いた文 */
+tr.ima .yomi b, tr.qr .yomi b { color: #0071e3; }
+tr.qr td { padding-top: 26px; padding-bottom: 26px; }
+tr.qr td b { font-size: 26px; }
+tr.qr input { padding: 11px 22px; font-size: 17px; }
 
-.tsuzuke { margin: -40px 0 8px; text-align: right; }
-audio { width: 320px; max-width: 100%; margin-top: 10px; }
-.top { margin: 10px 0 0; text-align: right; font-size: 12px; }
+audio { display: block; width: 320px; max-width: 100%; margin-top: 20px; }
 
-#foot {
-	border-top: 1px solid #ddd;
-	padding: 14px 0 18px;
-	font-size: 12px;
-	color: #707070;
-}
+#foot { padding: 18px 0 24px; border-top: 1px solid #d2d2d7; background: #f5f5f7; font-size: 12px; color: #6e6e73; }
+#foot a { color: #6e6e73; }
 
 /* スマートフォン */
-@media screen and (max-width: 820px) {
-	body { padding: 0; background: #fff; }
-	#wrap { width: auto; padding: 0 12px; border: 0; border-radius: 0; box-shadow: none; }
-	#head { padding: 16px 0 12px; }
-	#head h1 { font-size: 21px; }
-	#head h1 small { font-size: 14px; }
-	h2 { font-size: 18px; margin-top: 34px; }
-	th, td { padding: 7px 6px; }
-	td.yomi { font-size: 13px; }
-	.ja { width: 31%; }
-	.oto { width: 82px; white-space: normal; }
-	.oto input { width: 100%; padding-left: 0; padding-right: 0; font-size: 12px; }
-	.oto1 { width: 52px; }
+@media screen and (max-width: 734px) {
+	.in { padding: 0 16px; }
+	#name { font-size: 17px; }
+	#nav p { font-size: 12px; }
+	#nav p a, #nav p b { margin-left: 13px; }
+	#head { padding: 40px 16px 0; }
+	h1 { font-size: 34px; }
+	.sub { font-size: 19px; }
+	.lead { margin: 20px auto; padding: 0 16px; font-size: 14px; }
+	#mokuji { margin-bottom: 16px; padding: 0 10px; font-size: 15px; }
+	#mokuji a { margin: 0 9px; }
+	.sec { padding: 40px 0; }
+	h2 { font-size: 23px; margin-bottom: 16px; }
+	h2 small { font-size: 14px; }
+	.tsuzuke { right: 16px; top: 1px; font-size: 15px; }
+	td { font-size: 15px; padding: 12px 8px 12px 0; }
+	td b { font-size: 18px; }
+	.yomi { font-size: 13px; }
+	.ja { width: 32%; }
+	.oto { width: 68px; white-space: normal; text-align: center; }
+	.oto input + input { padding: 6px 0 0; }
+	tr.qr td b { font-size: 20px; }
+	tr.qr input { padding: 11px 17px; }
 	audio { width: 100%; }
 }
